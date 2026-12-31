@@ -214,7 +214,7 @@ window.MEDIA_MANIFEST = [
     "id": "m15",
     "type": "video",
     "thumb": "media/thumbs/m15.jpg",
-    "src": "asserts/9C298AA5-5972-4EFE-8D87-D31C2BC241FD.MP4",
+    "src": "media/videos/m15.mp4",
     "origFile": "9C298AA5-5972-4EFE-8D87-D31C2BC241FD.MP4",
     "dateLabel": "Sep 14, 2026",
     "isoDate": "2026-09-14",
