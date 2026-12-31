@@ -1,0 +1,24 @@
+# OS & editor junk
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Raw/oversized originals replaced by browser-optimized copies in media/
+# (keeps originals safely on disk without bloating Git or exceeding GitHub's 100 MB limit)
+asserts/21D65059-E034-4532-959D-DEADFBE7C9D5.PNG
+asserts/55C07524-585C-4D81-86EB-B31F92739D34.PNG
+asserts/6C9AA843-C11C-4B4C-ADE4-A9D5FDA4279A.PNG
+asserts/74FEC4C5-5081-4AA8-B4ED-F3A8690CEF50.PNG
+asserts/797D4E79-C7CD-42AE-B98F-0A8A24638982.PNG
+asserts/AB9353F4-2C9E-4FDC-A947-DE2FD603B585.PNG
+asserts/ChatGPT Image Sep 11, 2026 at 12_57_25 AM.PNG
+asserts/D26A0AC1-FD93-4B5A-A93E-8B6D550C8912.PNG
+asserts/E4BF3CD5-A25A-4099-A76E-9AECE097573E.PNG
+asserts/EA912C70-26CF-4F3F-BCBB-20C9F873F3AF.PNG
+asserts/FC76BCFD-099D-41A7-8401-CE31F45DF82D.PNG
+asserts/IMG_20220422_153118_Original.jpg
+asserts/IMG_20220624_201056_Original.jpg
+asserts/IMG_5284.HEIC
+asserts/IMG_5288.HEIC
+asserts/IMG_6565.MOV
+asserts/IMG_6569.mov
